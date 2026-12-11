@@ -1,7 +1,0 @@
-__pycache__/
-.pytest_cache/
-.venv/
-*.pyc
-# Raw data stays out of git: it is large and has its own licence.
-data/*
-!data/.gitkeep

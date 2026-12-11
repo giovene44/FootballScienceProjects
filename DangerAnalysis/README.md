@@ -2,7 +2,7 @@
 
 Where does Atalanta create its chances, where does it concede them, and how does that compare with an average Serie A team? This project answers that with an expected-goals (xG) model built from public Wyscout event data, and then looks at how each shot started and whether the defence has a weak spot.
 
-Everything is in one notebook, [`danger_analysis.ipynb`](danger_analysis.ipynb), which runs from the raw files to the conclusions. GitHub shows it with all the tables and pictures.
+Everything is in one notebook, [`danger_analysis.ipynb`](assets/danger_analysis.ipynb), which runs from the raw files to the conclusions. GitHub shows it with all the tables and pictures.
 
 This is a personal project. It is not connected to Atalanta or Wyscout.
 
@@ -17,15 +17,15 @@ Over 38 league matches Atalanta created 63.2 xG and conceded 33.3. An average Se
 - **No clear weak spot.** I tested 22 patterns (how the move was played and where the shot was taken, wing crosses by side of the goal, and parts of the match). Atalanta concedes more than the average team in 4, and none is clearly above. The closest lead is crosses from the wing ending at the near post side (12 shots, +0.4 xG, range -0.7 to +1.8), which one season cannot confirm.
 - **In the six matches where Atalanta conceded the most xG,** the opponent had more shots (14.0 against 8.9) and more of them inside the box. It was not set pieces, late shots or one kind of play. Atalanta won three of those six.
 
-![Atalanta against the average team, by zone](danger_zones_atalanta_vs_average.png)
+![Atalanta against the average team, by zone](assets/danger_zones_atalanta_vs_average.png)
 
-![How sure are the zone differences](danger_zones_uncertainty.png)
+![How sure are the zone differences](assets/danger_zones_uncertainty.png)
 
-![Where the ball was won](danger_recoveries_vs_average.png)
+![Where the ball was won](assets/danger_recoveries_vs_average.png)
 
-![How each shot started](danger_moves_start.png)
+![How each shot started](assets/danger_moves_start.png)
 
-![Weak-spot scan](danger_weak_spots.png)
+![Weak-spot scan](assets/danger_weak_spots.png)
 
 ## How it works
 
