@@ -46,7 +46,8 @@ Over 38 league matches Atalanta created 63.2 xG and conceded 33.3. An average Se
 2. Install the libraries, from this folder: `pip install -r requirements.txt`
 3. Open the notebook and choose "Restart and run all". The pictures are saved in the `assets/` folder. The event files are large, so loading them is the slow part.
 
-Developed on Python 3.12. The data is not in this repository: check the licence on the figshare page before sharing it.
+Developed on Python 3.12. The data is not in this repository because it is large. It is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you can download it from the figshare page above.
+
 
 ## Limits
 
@@ -57,6 +58,17 @@ Developed on Python 3.12. The data is not in this repository: check the licence 
 - "Left" and "right" in the zone names rely on an assumption about the direction of Wyscout's y axis.
 - The data is from 2017/18, so squads and tactics are out of date.
 
+## What I would do next
+
+With public event data, this project can say where shots are taken and how the moves behind them started. It cannot say why. These are the next steps I would take, roughly in this order:
+
+- **Add context to the xG model.** Use the positions of defenders and the goalkeeper, which needs tracking data or freeze-frame data, so the model can tell a free shot from a crowded one and a finishing signal can be separated from shot quality.
+- **Follow the moves before the shot.** Measure what happens before the shot (progression, pressure, speed) and test which kinds of moves lead to the best chances, with a proper possession definition instead of my own rules.
+- **Use more than one season.** The ranges here show how much the result moves with the choice of matches. More seasons would show whether the weak-spot scan finds anything that repeats.
+- **Turn it into opponent preparation.** Run the same scan on the next opponent, to show where a team creates and concedes its danger and where the usual patterns break, in a one-page brief for the coaching staff.
+
 ## Credit
 
 Data: Pappalardo, L., Cintia, P., Rossi, A., Massucco, E., Ferragina, P., Pedreschi, D., Giannotti, F. (2019). *A public data set of spatio-temporal match events in soccer competitions.* Scientific Data 6, 236. https://doi.org/10.1038/s41597-019-0247-7
+
+The data is licensed CC BY 4.0. All analysis, models and pictures here are my own work and use the data without changes to the original files.

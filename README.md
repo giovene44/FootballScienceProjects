@@ -12,7 +12,7 @@ These are personal projects. They are not connected to any club or to Wyscout.
 
 ## Data
 
-The data is not in this repository. The projects use the public Wyscout 2017/18 event data from the [figshare collection "Soccer match event dataset"](https://figshare.com/collections/Soccer_match_event_dataset/4415000). Check its licence before sharing it.
+The data is not in this repository. The projects use the public Wyscout 2017/18 event data from the [figshare collection "Soccer match event dataset"](https://figshare.com/collections/Soccer_match_event_dataset/4415000). It is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Put it in a `data/` folder at the top of this repository, so that all projects can use the same files:
 
