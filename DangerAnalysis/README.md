@@ -2,7 +2,7 @@
 
 Where does Atalanta create its chances, where does it concede them, and how does that compare with an average Serie A team? This project answers that with an expected-goals (xG) model built from public Wyscout event data, and then looks at how each shot started and whether the defence has a weak spot.
 
-Everything is in one notebook, [`danger_analysis.ipynb`](assets/danger_analysis.ipynb), which runs from the raw files to the conclusions. GitHub shows it with all the tables and pictures.
+Everything is in one notebook, [`danger_analysis.ipynb`](danger_analysis.ipynb), which runs from the raw files to the conclusions. GitHub shows it with all the tables and pictures.
 
 This is a personal project. It is not connected to Atalanta or Wyscout.
 
@@ -39,12 +39,12 @@ Over 38 league matches Atalanta created 63.2 xG and conceded 33.3. An average Se
 
 ## Run it
 
-1. Download the Wyscout 2017/18 data from the [figshare collection "Soccer match event dataset"](https://figshare.com/collections/Soccer_match_event_dataset/4415000) and put it in a `data/` folder next to the notebook:
+1. Download the Wyscout 2017/18 data from the [figshare collection "Soccer match event dataset"](https://figshare.com/collections/Soccer_match_event_dataset/4415000) and put it in a `data/` folder at the top of the repository (one level above the notebook), like this:
    - `data/teams.json`
    - `data/matches/matches_Italy.json`
    - `data/events/events_<League>.json` for Italy, England, France, Germany and Spain
-2. Install the libraries: `pip install -r requirements.txt`
-3. Open the notebook and choose "Restart and run all". The pictures are saved next to it. The event files are large, so loading them is the slow part.
+2. Install the libraries, from this folder: `pip install -r requirements.txt`
+3. Open the notebook and choose "Restart and run all". The pictures are saved in the `assets/` folder. The event files are large, so loading them is the slow part.
 
 Developed on Python 3.12. The data is not in this repository: check the licence on the figshare page before sharing it.
 
