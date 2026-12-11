@@ -4,4 +4,4 @@ data/
 atalanta_moves.csv
 .ipynb_checkpoints/
 __pycache__/
- *.zip
+*.zip
