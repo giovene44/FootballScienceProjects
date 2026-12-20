@@ -6,7 +6,7 @@
 
 I wrote the notebook step by step, with an AI assistant (Claude) as a tutor. I can explain every step.
 
-The notebook is `xg_defenders.ipynb`: it has the explanations and all the results.
+The notebook is `xg_improved.ipynb`: it has the explanations and all the results.
 
 ## What I found
 
@@ -66,7 +66,7 @@ Their log loss is better than my freeze-frame model by 0.014 (range +0.003 to +0
 ```
 pip install -r requirements.txt
 python download_data.py          # about 110 MB, to ../data/statsbomb/
-jupyter notebook xg_defenders.ipynb
+jupyter notebook xg_improved.ipynb
 ```
 
 ## Data and credit
